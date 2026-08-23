@@ -28,7 +28,9 @@ public enum FileFormat {
   ORC("orc", true),
   PARQUET("parquet", true),
   AVRO("avro", true),
-  METADATA("metadata.json", false);
+  METADATA("metadata.json", false),
+  /** SysML/OTel machine analog and warehouse-owned HDF5 data files. */
+  HDF5("h5", true);
 
   private final String ext;
   private final boolean splittable;
